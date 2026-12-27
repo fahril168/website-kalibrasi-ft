@@ -4,6 +4,10 @@ venv/
 node_modules/
 dist/
 uploads/
+!backend/uploads/
+backend/uploads/*
+!backend/uploads/covers/
+!backend/uploads/covers/*
 backend/private_documents/
 __pycache__/
 *.py[cod]

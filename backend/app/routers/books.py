@@ -18,6 +18,7 @@ from ..models import Author, Book, BookCopy, Category, SearchLog, StudyProgram, 
 router = APIRouter(prefix="/books", tags=["books"])
 
 COVER_DIR = settings.uploads_dir / "covers"
+DEFAULT_COVER_DIR = Path(__file__).resolve().parents[2] / "uploads" / "covers"
 COVER_MAX_BYTES = 2 * 1024 * 1024
 COVER_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}
 
@@ -451,7 +452,10 @@ def get_book_cover(filename: str):
     safe = Path(filename).name
     path = (COVER_DIR / safe).resolve()
     if path.parent != COVER_DIR.resolve() or not path.is_file():
-        raise HTTPException(404, "Sampul tidak ditemukan")
+        fallback = (DEFAULT_COVER_DIR / safe).resolve()
+        if fallback.parent != DEFAULT_COVER_DIR.resolve() or not fallback.is_file():
+            raise HTTPException(404, "Sampul tidak ditemukan")
+        path = fallback
     return FileResponse(path, media_type=_cover_media_type(path))
 
 
