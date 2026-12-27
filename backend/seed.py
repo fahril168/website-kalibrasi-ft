@@ -52,27 +52,20 @@ with SessionLocal() as db:
         "Teknik Kelautan": "E1G1",
         "Informatika": "E1E1",
     }
-    prodis = []
-    for name in PRODI:
-        existing_prodi = db.query(StudyProgram).filter(StudyProgram.code == program_codes[name]).first()
-        if existing_prodi is None:
-            existing_prodi = StudyProgram(
-                name=name,
-                code=program_codes[name],
-                degree="S1",
-                faculty="Fakultas Teknik",
-            )
-            db.add(existing_prodi)
-        prodis.append(existing_prodi)
+    prodis = [
+        StudyProgram(
+            name=name,
+            code=program_codes[name],
+            degree="S1",
+            faculty="Fakultas Teknik",
+        )
+        for name in PRODI
+    ]
+    db.add_all(prodis)
     db.flush()
 
-    cats = []
-    for name, description in CATEGORY_TYPES:
-        existing_cat = db.query(Category).filter(Category.name == name).first()
-        if existing_cat is None:
-            existing_cat = Category(name=name, description=description)
-            db.add(existing_cat)
-        cats.append(existing_cat)
+    cats = [Category(name=name, description=description) for name, description in CATEGORY_TYPES]
+    db.add_all(cats)
     db.flush()
 
     # Settings
@@ -112,17 +105,8 @@ with SessionLocal() as db:
         "users.manage", "roles.manage", "study_programs.manage", "master_data.manage",
         "audit.view", "settings.manage", "dashboard.view",
     ]
-    existing_perms = {
-        p.code: p
-        for p in db.query(Permission).filter(Permission.code.in_(permission_codes)).all()
-    }
-    permissions = []
-    for code in permission_codes:
-        perm = existing_perms.get(code)
-        if perm is None:
-            perm = Permission(code=code)
-            db.add(perm)
-        permissions.append(perm)
+    permissions = [Permission(code=code) for code in permission_codes]
+    db.add_all(permissions)
     db.flush()
     role_map["admin"].permissions = permissions
     role_map["pimpinan"].permissions = [next(p for p in permissions if p.code == "dashboard.view")]
@@ -151,11 +135,13 @@ with SessionLocal() as db:
     for i, (title, pub, year, shelf) in enumerate(BOOKS_DATA):
         cat = cats[i % len(cats)]
         prodi = prodis[i % len(prodis)]
+        cover_path = f"/api/v1/books/covers/book-{(i % 5) + 1}-cover.jpg" if i < 5 else None
         book = Book(
             title=title, publisher=pub, publication_year=year,
             isbn=f"978-602-{i:05d}-0", category_id=cat.id,
             study_program_id=prodi.id,
-            shelf_location=shelf, description=f"Deskripsi untuk buku {title}."
+            shelf_location=shelf, description=f"Deskripsi untuk buku {title}.",
+            cover_image=cover_path
         )
         book.authors = [authors[i % len(authors)]]
         db.add(book)

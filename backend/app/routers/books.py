@@ -19,6 +19,7 @@ router = APIRouter(prefix="/books", tags=["books"])
 
 COVER_DIR = settings.uploads_dir / "covers"
 DEFAULT_COVER_DIR = Path(__file__).resolve().parents[2] / "uploads" / "covers"
+BUNDLED_COVER_DIR = Path(__file__).resolve().parents[1] / "static_covers"
 COVER_MAX_BYTES = 2 * 1024 * 1024
 COVER_TYPES = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp"}
 
@@ -450,13 +451,12 @@ async def upload_book_cover(
 @router.get("/covers/{filename}")
 def get_book_cover(filename: str):
     safe = Path(filename).name
-    path = (COVER_DIR / safe).resolve()
-    if path.parent != COVER_DIR.resolve() or not path.is_file():
-        fallback = (DEFAULT_COVER_DIR / safe).resolve()
-        if fallback.parent != DEFAULT_COVER_DIR.resolve() or not fallback.is_file():
-            raise HTTPException(404, "Sampul tidak ditemukan")
-        path = fallback
-    return FileResponse(path, media_type=_cover_media_type(path))
+    for directory in (COVER_DIR, DEFAULT_COVER_DIR, BUNDLED_COVER_DIR):
+        root = directory.resolve()
+        candidate = (root / safe).resolve()
+        if candidate.parent == root and candidate.is_file():
+            return FileResponse(candidate, media_type=_cover_media_type(candidate))
+    raise HTTPException(404, "Sampul tidak ditemukan")
 
 
 @router.get("/{book_id}", response_model=BookOut)
