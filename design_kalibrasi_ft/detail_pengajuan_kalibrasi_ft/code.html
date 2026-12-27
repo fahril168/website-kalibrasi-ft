@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Pengajuan — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+          <span class="font-headline text-title-md text-primary">KALIBRASI FT</span>
+        </div>
+        <nav class="p-3 flex flex-col gap-1" aria-label="Menu Mahasiswa">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Dashboard</span></a>
+          <a href="../bebas-pustaka/BebasPustaka.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-lg"><i data-lucide="file-check-2" class="w-4 h-4"></i><span>Bebas Pustaka</span></a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+          <a href="../bebas-pustaka/BebasPustaka.html" class="hover:text-primary">Bebas Pustaka</a>
+          <span>/</span>
+          <span class="text-on-surface font-medium">Detail Pengajuan</span>
+        </div>
+        <a href="../profil-mahasiswa/ProfilMahasiswa.html" class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">RP</div>
+          <span class="hidden sm:inline font-label text-label-md text-on-surface">Raka Pratama Wijaya</span>
+        </a>
+      </header>
+
+      <main class="p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <a href="../bebas-pustaka/BebasPustaka.html" class="p-2 rounded-button border border-outline bg-surface text-on-surface hover:bg-surface-subtle"><i data-lucide="arrow-left" class="w-4 h-4"></i></a>
+            <div>
+              <div class="flex items-center gap-2.5">
+                <h1 class="font-headline text-headline-md text-on-surface font-mono tabular-nums">BP-2026-0084</h1>
+                <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Dalam Verifikasi</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant">Diajukan pada 24 Des 2026, 13:40 WITA</p>
+            </div>
+          </div>
+          <a href="../surat-bebas-pustaka/SuratBebasPustaka.html" class="px-4 py-2.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-lg self-start">Lihat Pratinjau Surat</a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <section class="lg:col-span-7 bg-surface border border-outline rounded-card p-6 flex flex-col gap-5">
+            <h2 class="font-headline text-title-lg text-on-surface">Informasi &amp; Dokumen Terunggah</h2>
+            <div class="grid grid-cols-2 gap-4 p-4 rounded-card bg-background border border-outline">
+              <div><p class="font-label text-label-md text-on-surface-variant">Mahasiswa</p><p class="font-body text-body-md text-on-surface font-medium">Raka Pratama Wijaya</p></div>
+              <div><p class="font-label text-label-md text-on-surface-variant">NIM</p><p class="font-mono text-mono-md text-on-surface tabular-nums">E1C122045</p></div>
+              <div><p class="font-label text-label-md text-on-surface-variant">Program Studi</p><p class="font-body text-body-md text-on-surface">S1 Teknik Mesin</p></div>
+              <div><p class="font-label text-label-md text-on-surface-variant">Petugas Pemeriksa</p><p class="font-body text-body-md text-on-surface">Siti Rahmawati, S.IP.</p></div>
+            </div>
+
+            <div class="p-4 rounded-card border border-outline flex flex-wrap sm:flex-nowrap items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <i data-lucide="file-text" class="w-5 h-5 text-primary shrink-0"></i>
+                <div class="min-w-0">
+                  <p class="font-label text-label-md text-on-surface truncate">TugasAkhir_RakaPratama_E1C122045.pdf</p>
+                  <p class="font-body text-body-sm text-on-surface-variant">7.4 MB · Diunggah 24 Des 2026</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm shrink-0">Valid</span>
+            </div>
+
+            <div class="p-4 rounded-card bg-secondary-container text-on-secondary-container">
+              <p class="font-label text-label-md">Catatan Petugas</p>
+              <p class="font-body text-body-sm mt-1">Berkas naskah tugas akhir sudah sesuai format. Menunggu penyelesaian pengembalian 2 buku pinjaman aktif sebelum penerbitan surat.</p>
+            </div>
+          </section>
+
+          <aside class="lg:col-span-5 bg-surface border border-outline rounded-card p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-title-lg text-on-surface">Timeline Verifikasi</h2>
+            <div class="flex flex-col gap-4">
+              <div class="flex gap-3 items-start">
+                <div class="w-6 h-6 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></div>
+                <div><p class="font-label text-label-md text-on-surface">Pengajuan Diterima Sistem</p><p class="font-body text-body-sm text-on-surface-variant">24 Des 2026, 13:40 WITA</p></div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-6 h-6 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></div>
+                <div><p class="font-label text-label-md text-on-surface">Pemeriksaan Berkas Tugas Akhir</p><p class="font-body text-body-sm text-on-surface-variant">24 Des 2026, 15:10 WITA</p></div>
+              </div>
+              <div class="flex gap-3 items-start">
+                <div class="w-6 h-6 rounded-full bg-warning-container text-on-warning-container flex items-center justify-center shrink-0"><i data-lucide="clock" class="w-3.5 h-3.5"></i></div>
+                <div><p class="font-label text-label-md text-on-surface">Verifikasi Bebas Pinjaman</p><p class="font-body text-body-sm text-on-surface-variant">Menunggu pengembalian buku aktif</p></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script>document.addEventListener('DOMContentLoaded', () => { if (window.lucide) lucide.createIcons(); });</script>
+
+
+</body></html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk Portal — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="74856b4cc8f01a82===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    [hidden] { display: none !important; }
+    .eng-grid-bg {
+      background-color: #F5F7FA;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(50, 118, 183, 0.06) 0%, transparent 45%),
+        linear-gradient(to right, rgba(23, 59, 99, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(23, 59, 99, 0.045) 1px, transparent 1px);
+      background-size: 100% 100%, 32px 32px, 32px 32px;
+    }
+    .eng-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+</head>
+<body class="bg-background eng-grid-bg text-on-background font-body antialiased">
+  <div class="min-h-[1024px] grid grid-cols-1 lg:grid-cols-12" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Institutional Left Panel -->
+    <aside class="hidden lg:flex lg:col-span-5 relative overflow-hidden bg-primary text-on-primary p-12 flex-col justify-between">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDD8nuz4JDUCaFFtSfzHjvw6mu_NWcSP2Xutnux2C96zukXcoAUVKLxJZfsR2F66z4vNwzqZKbjW6eBYiNdhxnle5uR-XZzA5Vfp0UxPpBVTTXXh4rqltKvjckFS6twcnFbGQFvIeGMeU7nfJLzD3CnPH9ChK0_Wo07TU3LIbCN_TzweFzb-SisQ0LKU1sA1z8ZhLXsJxoEhvIYcDpEFX85U7W5fZc77jIVI-ttgJBLmgbVFlguYCpIyOhAIUsY" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center scale-105" data-stitch-original-src="942740672ba41d13===../../images/login_campus_library.jpg">
+      <div class="absolute inset-0 bg-gradient-to-br from-primary/95 via-primary/85 to-[#0D233D]/95"></div>
+      <div class="absolute inset-0 eng-grid-dark pointer-events-none"></div>
+
+      <div class="relative z-10 flex items-center justify-between gap-4">
+        <a href="../landing-page/LandingPage.html" class="inline-flex items-center gap-3">
+          <div class="w-10 h-10 rounded-button bg-surface text-primary flex items-center justify-center shadow-sm">
+            <i data-lucide="library" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">KALIBRASI FT</p>
+            <p data-design-text-token="label-md" class="font-label text-label-md text-primary-container">Fakultas Teknik</p>
+          </div>
+        </a>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/40 backdrop-blur-sm border border-primary-container/20 font-mono text-label-sm tabular-nums text-on-primary">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-accent"></span>
+          </span>
+          <span id="live-wita-clock">Memuat waktu...</span>
+        </div>
+      </div>
+
+      <div class="relative z-10 flex flex-col gap-6 max-w-md">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-primary text-balance">
+          Portal Akademik &amp; Layanan Perpustakaan Terintegrasi
+        </h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-primary-container text-pretty">
+          Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memproses surat bebas pustaka, dan berkonsultasi dengan pustakawan.
+        </p>
+
+        <div class="flex flex-col gap-3 pt-2">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-button bg-secondary/90 text-on-secondary flex items-center justify-center shrink-0">
+              <i data-lucide="book-check" class="w-4 h-4"></i>
+            </div>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary">Tracking peminjaman &amp; tenggat pengembalian</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-button bg-secondary/90 text-on-secondary flex items-center justify-center shrink-0">
+              <i data-lucide="qr-code" class="w-4 h-4"></i>
+            </div>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary">Surat bebas pustaka digital terverifikasi</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded-button bg-secondary/90 text-on-secondary flex items-center justify-center shrink-0">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+            </div>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-primary">Konsultasi literatur langsung dengan pustakawan</span>
+          </div>
+        </div>
+      </div>
+
+      <p data-design-text-token="body-sm" class="relative z-10 font-body text-body-sm text-primary-container">
+        Akun dikelola oleh Administrator Akademik Fakultas Teknik.
+      </p>
+    </aside>
+
+    <!-- Login Form Panel -->
+    <main class="lg:col-span-7 flex flex-col justify-center items-center p-6 sm:p-10">
+      <div class="w-full max-w-md flex flex-col gap-6">
+        <div class="flex items-center justify-between">
+          <a href="../landing-page/LandingPage.html" class="inline-flex items-center gap-2 font-label text-label-lg text-primary hover:text-secondary">
+            <i data-lucide="arrow-left" class="w-4 h-4"></i>
+            <span>Kembali ke Beranda</span>
+          </a>
+        </div>
+
+        <div class="bg-surface border border-outline rounded-card p-6 sm:p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-1.5">
+            <div class="lg:hidden flex items-center gap-2.5 mb-2">
+              <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center">
+                <i data-lucide="library" class="w-4 h-4"></i>
+              </div>
+              <span class="font-headline text-title-md text-primary">KALIBRASI FT</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Masuk ke Akun Anda</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Masukkan NIM atau email institusi yang terdaftar.
+            </p>
+          </div>
+
+          <!-- Error Banner -->
+          <div id="login-error" hidden role="alert" class="p-3.5 rounded-input bg-danger-container text-on-danger-container flex items-start gap-2.5">
+            <i data-lucide="alert-circle" class="w-4 h-4 mt-0.5 shrink-0"></i>
+            <span id="login-error-text" data-design-text-token="body-sm" class="font-body text-body-sm"></span>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-4" novalidate>
+            <!-- Email / NIM -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email atau NIM</span>
+              <input id="identifier-input" type="text" value="21060122130045" placeholder="21060122130045 atau nama@ft.univ.ac.id" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-2 focus:ring-secondary-container focus:outline-none">
+            </label>
+
+            <!-- Password -->
+            <div class="flex flex-col gap-1.5">
+              <label for="password-input" data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Kata Sandi</label>
+              <div class="relative flex items-center">
+                <input id="password-input" type="password" value="MahasiswaFT2026" placeholder="Masukkan kata sandi" class="w-full pl-3.5 pr-11 py-2.5 rounded-input border border-outline-strong bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus:ring-2 focus:ring-secondary-container focus:outline-none">
+                <button id="toggle-password" type="button" aria-label="Tampilkan kata sandi" class="absolute right-2.5 p-1.5 rounded-sm text-on-surface-variant hover:text-on-surface cursor-pointer">
+                  <i id="eye-icon" data-lucide="eye" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Remember me & Forgot password -->
+            <div class="flex items-center justify-between gap-2 pt-1">
+              <label class="inline-flex items-center gap-2 cursor-pointer">
+                <input type="checkbox" checked class="rounded-sm border-outline-strong text-primary focus:ring-secondary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface">Ingat saya</span>
+              </label>
+              <a href="#forgot-password" id="forgot-link" class="font-label text-label-md text-secondary hover:text-primary">Lupa kata sandi?</a>
+            </div>
+
+            <!-- Submit Button -->
+            <button id="login-submit" type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-button bg-primary text-on-primary hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 transition-colors duration-state-change cursor-pointer">
+              <span id="login-btn-text" data-design-text-token="label-lg" class="font-label text-label-lg">Masuk ke Portal</span>
+            </button>
+          </form>
+
+          <!-- Institutional Notice -->
+          <div class="pt-4 border-t border-outline flex items-start gap-2.5">
+            <i data-lucide="shield-alert" class="w-4 h-4 text-on-surface-variant mt-0.5 shrink-0"></i>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Pendaftaran akun mandiri dinonaktifkan. Hubungi bagian akademik atau administrator perpustakaan jika mengalami kendala akses.
+            </p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+
+      const pwInput = document.getElementById('password-input');
+      const toggleBtn = document.getElementById('toggle-password');
+      toggleBtn.addEventListener('click', () => {
+        const isPw = pwInput.type === 'password';
+        pwInput.type = isPw ? 'text' : 'password';
+        toggleBtn.setAttribute('aria-label', isPw ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+      });
+
+      const form = document.getElementById('login-form');
+      const idInput = document.getElementById('identifier-input');
+      const errBox = document.getElementById('login-error');
+      const errText = document.getElementById('login-error-text');
+      const submitBtn = document.getElementById('login-submit');
+      const btnText = document.getElementById('login-btn-text');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        errBox.hidden = true;
+
+        const idVal = idInput.value.trim();
+        const pwVal = pwInput.value.trim();
+
+        if (!idVal) {
+          errText.textContent = 'Email atau NIM wajib diisi.';
+          errBox.hidden = false;
+          idInput.focus();
+          return;
+        }
+        if (pwVal.length < 6) {
+          errText.textContent = 'Kata sandi minimal 6 karakter.';
+          errBox.hidden = false;
+          pwInput.focus();
+          return;
+        }
+
+        submitBtn.disabled = true;
+        btnText.textContent = 'Memverifikasi akun...';
+        setTimeout(() => {
+          submitBtn.disabled = false;
+          btnText.textContent = 'Masuk ke Portal';
+          errBox.hidden = false;
+          errBox.className = 'p-3.5 rounded-input bg-success-container text-on-success-container flex items-center justify-between gap-2.5';
+          errText.innerHTML = '<span>Login berhasil (simulasi).</span> <a href="../student-dashboard/StudentDashboard.html" class="font-semibold underline">Buka Dashboard Mahasiswa &rarr;</a>';
+        }, 500);
+      });
+
+      document.getElementById('forgot-link').addEventListener('click', (e) => {
+        e.preventDefault();
+        errBox.hidden = false;
+        errBox.className = 'p-3.5 rounded-input bg-secondary-container text-on-secondary-container flex items-start gap-2.5';
+        errText.textContent = 'Tautan reset kata sandi dikirim ke email institusi Anda (simulasi).';
+      });
+      function updateWitaClock() {
+        const el = document.getElementById('live-wita-clock');
+        if (!el) return;
+        const now = new Date();
+        const pad = n => String(n).padStart(2, '0');
+        el.textContent = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())} WITA`;
+      }
+      updateWitaClock();
+      setInterval(updateWitaClock, 1000);
+    });
+  </script>
+
+
+</body></html>

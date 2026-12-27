@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2
+pymysql
+cryptography
+alembic
+pydantic-settings
+email-validator
+PyJWT
+argon2-cffi
+pytest
+httpx
+python-multipart
+reportlab
+qrcode[pil]
+openpyxl
+certifi

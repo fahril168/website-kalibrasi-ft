@@ -1,0 +1,148 @@
+[
+  {
+    "id": "A01",
+    "name": "bebas_pustaka",
+    "route": "/bebas-pustaka",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [
+      "GET http://127.0.0.1:5173/node_modules/.vite/deps/recharts.js?v=0353fd01 net::ERR_ABORTED"
+    ],
+    "badResponses": []
+  },
+  {
+    "id": "A02",
+    "name": "detail_konsultasi",
+    "route": "/konsultasi-pustakawan/1",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A03",
+    "name": "detail_peminjaman",
+    "route": "/peminjaman-saya/1",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A04",
+    "name": "detail_pengajuan",
+    "route": "/bebas-pustaka",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A05",
+    "name": "dashboard_mahasiswa",
+    "route": "/dashboard",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A06",
+    "name": "konsultasi",
+    "route": "/konsultasi-pustakawan",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A07",
+    "name": "notifikasi",
+    "route": "/notifikasi",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A08",
+    "name": "peminjaman_saya",
+    "route": "/peminjaman-saya",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A09",
+    "name": "pencarian_referensi",
+    "route": "/cari-referensi",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A10",
+    "name": "pengajuan_bebas_pustaka",
+    "route": "/bebas-pustaka/pengajuan",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A11",
+    "name": "profil_mahasiswa",
+    "route": "/profil",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A12",
+    "name": "riwayat_peminjaman",
+    "route": "/riwayat-peminjaman",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A13",
+    "name": "surat_bebas_pustaka",
+    "route": "/bebas-pustaka",
+    "status": "TIDAK DIUJI",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/login; body=KALIBRASI FT Fakultas Teknik Portal Akademik & Layanan Perpustakaan Terintegrasi Masuk menggunakan akun institusi untuk mengajukan peminjaman buku, mengunduh karya ilmiah, memprose",
+    "consoleErrors": [],
+    "failedRequests": [],
+    "badResponses": []
+  },
+  {
+    "id": "A14",
+    "name": "verifikasi_surat",
+    "route": "/verifikasi-surat/not-a-real-code",
+    "status": "LULUS",
+    "detail": "HTTP 200; url=http://127.0.0.1:5173/verifikasi-surat/not-a-real-code; body=Verifikasi Tidak Valid Kode verifikasi tidak valid",
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedRequests": [],
+    "badResponses": [
+      "404 GET http://localhost:8000/api/v1/clearances/verify/not-a-real-code"
+    ]
+  }
+]

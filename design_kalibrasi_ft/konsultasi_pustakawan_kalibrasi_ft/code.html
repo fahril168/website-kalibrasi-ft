@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konsultasi Pustakawan — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+          <span class="font-headline text-title-md text-primary">KALIBRASI FT</span>
+        </div>
+        <nav class="p-3 flex flex-col gap-1" aria-label="Menu Mahasiswa">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Dashboard</span></a>
+          <a href="../pencarian-referensi/PencarianReferensi.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="search" class="w-4 h-4"></i><span>Cari Referensi</span></a>
+          <a href="../peminjaman-saya/PeminjamanSaya.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="book-marked" class="w-4 h-4"></i><span>Peminjaman Saya</span></a>
+          <a href="../riwayat-peminjaman/RiwayatPeminjaman.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="history" class="w-4 h-4"></i><span>Riwayat Peminjaman</span></a>
+          <a href="../bebas-pustaka/BebasPustaka.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="file-check-2" class="w-4 h-4"></i><span>Bebas Pustaka</span></a>
+          <a href="KonsultasiPustakawan.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-lg"><i data-lucide="message-square" class="w-4 h-4"></i><span>Konsultasi Pustakawan</span></a>
+          <a href="../notifikasi/Notifikasi.html" class="flex items-center justify-between px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg">
+            <span class="flex items-center gap-3"><i data-lucide="bell" class="w-4 h-4"></i><span>Notifikasi</span></span>
+            <span class="px-2 py-0.5 rounded-full bg-danger-container text-on-danger-container font-label text-label-sm">3</span>
+          </a>
+          <a href="../profil-mahasiswa/ProfilMahasiswa.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="user" class="w-4 h-4"></i><span>Profil</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline">
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-danger hover:bg-danger-container font-label text-label-lg"><i data-lucide="log-out" class="w-4 h-4"></i><span>Keluar</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant truncate">
+          <a href="../student-dashboard/StudentDashboard.html" class="hover:text-primary shrink-0">Portal Mahasiswa</a>
+          <span>/</span>
+          <span class="text-on-surface font-medium truncate">Konsultasi Pustakawan</span>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../notifikasi/Notifikasi.html" class="relative p-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface" aria-label="Notifikasi">
+            <i data-lucide="bell" class="w-5 h-5"></i>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-danger"></span>
+          </a>
+          <a href="../profil-mahasiswa/ProfilMahasiswa.html" class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">RP</div>
+            <span class="hidden sm:inline font-label text-label-md text-on-surface">Raka Pratama Wijaya</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="p-4 sm:p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-on-surface">Konsultasi Pustakawan</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Diskusi langsung bersama pustakawan untuk bimbingan referensi skripsi, akses jurnal, dan administrasi.</p>
+          </div>
+          <button type="button" id="toggleNewConsultBtn" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md self-start focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <i data-lucide="plus" class="w-4 h-4"></i>
+            <span>Konsultasi Baru</span>
+          </button>
+        </div>
+
+        <!-- New Consultation Panel (Hidden by default) -->
+        <section id="newConsultPanel" class="hidden bg-surface border border-outline rounded-card p-6 flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-md text-on-surface">Buat Topik Konsultasi Baru</h2>
+            <button type="button" id="closeConsultBtn" class="p-1.5 rounded-button text-on-surface-variant hover:bg-surface-subtle"><i data-lucide="x" class="w-4 h-4"></i></button>
+          </div>
+          <form id="newConsultForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label for="consultTopic" class="block font-label text-label-md text-on-surface mb-1">Judul / Topik Konsultasi</label>
+              <input id="consultTopic" type="text" required placeholder="Contoh: Pencarian Standar SNI Beton Bertulang" class="w-full px-3.5 py-2 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            </div>
+            <div>
+              <label for="consultCategory" class="block font-label text-label-md text-on-surface mb-1">Kategori Layanan</label>
+              <select id="consultCategory" class="w-full px-3.5 py-2 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <option value="Referensi Skripsi">Referensi Skripsi</option>
+                <option value="Akses Jurnal">Akses Jurnal &amp; E-Book</option>
+                <option value="Bebas Pustaka">Bebas Pustaka</option>
+                <option value="Peminjaman">Peminjaman &amp; Sirkulasi</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label for="consultMessage" class="block font-label text-label-md text-on-surface mb-1">Pesan Awal</label>
+              <textarea id="consultMessage" rows="3" required placeholder="Jelaskan kebutuhan referensi atau kendala yang Anda alami..." class="w-full px-3.5 py-2 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"></textarea>
+            </div>
+            <div class="sm:col-span-2 flex justify-end gap-3">
+              <button type="submit" class="px-5 py-2 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md">Kirim Konsultasi</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Search & Category Filters -->
+        <section class="bg-surface border border-outline rounded-card p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="relative flex-1 max-w-md">
+            <i data-lucide="search" class="w-4 h-4 text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="consultSearch" type="text" placeholder="Cari topik atau nama pustakawan..." class="w-full pl-10 pr-4 py-2 rounded-input border border-outline-strong bg-background text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" data-filter="Semua" class="filter-chip px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">Semua</button>
+            <button type="button" data-filter="Referensi Skripsi" class="filter-chip px-3.5 py-1.5 rounded-full bg-background border border-outline-strong text-on-surface-variant hover:text-on-surface font-label text-label-sm">Referensi Skripsi</button>
+            <button type="button" data-filter="Bebas Pustaka" class="filter-chip px-3.5 py-1.5 rounded-full bg-background border border-outline-strong text-on-surface-variant hover:text-on-surface font-label text-label-sm">Bebas Pustaka</button>
+            <button type="button" data-filter="Akses Jurnal" class="filter-chip px-3.5 py-1.5 rounded-full bg-background border border-outline-strong text-on-surface-variant hover:text-on-surface font-label text-label-sm">Akses Jurnal</button>
+          </div>
+        </section>
+
+        <!-- Conversation List -->
+        <section id="consultList" class="flex flex-col gap-3">
+          <a href="../detail-konsultasi/DetailKonsultasi.html" data-cat="Referensi Skripsi" class="consult-item bg-surface border border-outline hover:border-secondary rounded-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors">
+            <div class="flex items-start gap-4 min-w-0">
+              <div class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label text-label-md shrink-0">SA</div>
+              <div class="min-w-0 flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-md text-primary">KONS-2026-019</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Referensi Skripsi</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif · Balasan Baru</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface truncate">Rekomendasi Referensi Standar ASTM untuk Skripsi Material Komposit</h3>
+                <p class="font-body text-body-sm text-on-surface-variant truncate"><span class="font-medium text-on-surface">Dra. Siti Aminah, M.Lib.:</span> Baik Raka, saya sudah melampirkan daftar standar ASTM D3039 dan akses e-book terkait...</p>
+              </div>
+            </div>
+            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1 shrink-0">
+              <span class="font-body text-body-sm text-on-surface-variant">Hari ini, 10:42</span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary">Buka Percakapan <i data-lucide="chevron-right" class="w-4 h-4"></i></span>
+            </div>
+          </a>
+
+          <a href="../detail-konsultasi/DetailKonsultasi.html" data-cat="Bebas Pustaka" class="consult-item bg-surface border border-outline hover:border-secondary rounded-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors">
+            <div class="flex items-start gap-4 min-w-0">
+              <div class="w-11 h-11 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label text-label-md shrink-0">RK</div>
+              <div class="min-w-0 flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-md text-primary">KONS-2026-014</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Bebas Pustaka</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Menunggu Verifikasi</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface truncate">Format Lembar Pengesahan Unggah Mandiri Repositori Tugas Akhir</h3>
+                <p class="font-body text-body-sm text-on-surface-variant truncate"><span class="font-medium text-on-surface">Rina Kurniawati, S.Kom.:</span> Pastikan tanda tangan pembimbing sudah tercantum dalam PDF sebelum unggah ulang.</p>
+              </div>
+            </div>
+            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1 shrink-0">
+              <span class="font-body text-body-sm text-on-surface-variant">23 Des 2026</span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary">Buka Percakapan <i data-lucide="chevron-right" class="w-4 h-4"></i></span>
+            </div>
+          </a>
+
+          <a href="../detail-konsultasi/DetailKonsultasi.html" data-cat="Akses Jurnal" class="consult-item bg-surface border border-outline hover:border-secondary rounded-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-colors">
+            <div class="flex items-start gap-4 min-w-0">
+              <div class="w-11 h-11 rounded-full bg-surface-subtle text-on-surface flex items-center justify-center font-label text-label-md shrink-0">AF</div>
+              <div class="min-w-0 flex flex-col gap-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="font-mono text-mono-md text-primary">KONS-2026-007</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface-subtle text-on-surface-variant font-label text-label-sm">Akses Jurnal</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface-subtle text-on-surface-variant font-label text-label-sm">Selesai</span>
+                </div>
+                <h3 class="font-headline text-title-md text-on-surface truncate">Akses Remote VPN untuk Unduh Jurnal ScienceDirect &amp; IEEE Xplore</h3>
+                <p class="font-body text-body-sm text-on-surface-variant truncate"><span class="font-medium text-on-surface">Ahmad Fauzi, S.I.Pust.:</span> Akun SSO mahasiswa sudah aktif untuk akses jarak jauh, silakan dicoba kembali.</p>
+              </div>
+            </div>
+            <div class="flex sm:flex-col items-center sm:items-end justify-between gap-1 shrink-0">
+              <span class="font-body text-body-sm text-on-surface-variant">12 Des 2026</span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-primary">Buka Percakapan <i data-lucide="chevron-right" class="w-4 h-4"></i></span>
+            </div>
+          </a>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      const panel = document.getElementById('newConsultPanel');
+      document.getElementById('toggleNewConsultBtn').addEventListener('click', () => {
+        panel.classList.toggle('hidden');
+        panel.classList.toggle('flex');
+      });
+      document.getElementById('closeConsultBtn').addEventListener('click', () => {
+        panel.classList.add('hidden');
+        panel.classList.remove('flex');
+      });
+
+      const items = document.querySelectorAll('.consult-item');
+      const chips = document.querySelectorAll('.filter-chip');
+      let activeCat = 'Semua';
+
+      function filterList() {
+        const q = document.getElementById('consultSearch').value.toLowerCase();
+        items.forEach((item) => {
+          const matchCat = activeCat === 'Semua' || item.dataset.cat === activeCat;
+          const matchText = item.textContent.toLowerCase().includes(q);
+          item.classList.toggle('hidden', !(matchCat && matchText));
+        });
+      }
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeCat = chip.dataset.filter;
+          chips.forEach((c) => {
+            c.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-background border border-outline-strong text-on-surface-variant hover:text-on-surface font-label text-label-sm';
+          });
+          chip.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm';
+          filterList();
+        });
+      });
+
+      document.getElementById('consultSearch').addEventListener('input', filterList);
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,52 @@
+{
+  "loginUrl": "http://127.0.0.1:5173/login",
+  "loginBody": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Dashboard RP Raka Pratama Wijaya Portal Mahasiswa Portal Mahasiswa Selamat datang, Raka Pratama Wijaya. Akses menu di samping sesuai peran Anda. Peran Portal Mahasiswa Email Institusi mahasiswa@example.com Telepon 0812-4567-8910 Status Akun Aktif Menu Cepat Cari Referensi Koleksi Digital Repositori Peminj",
+  "routeResults": [
+    {
+      "route": "/dashboard",
+      "url": "http://127.0.0.1:5173/dashboard",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Dashboard RP Raka Pratama Wijaya Portal Mahasiswa Portal Mahasiswa Selamat datang, Raka Pratama Wijaya. Akses menu di samping sesuai peran Anda. Peran Portal Mahasiswa Email Institusi mahasiswa@example.com Tel"
+    },
+    {
+      "route": "/cari-referensi",
+      "url": "http://127.0.0.1:5173/cari-referensi?limit=9",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Cari Referensi RP Raka Pratama Wijaya Portal Mahasiswa Pencarian Referensi Cari buku berdasarkan judul, penulis, ISBN, tahun, dan bidang ilmu. Menampilkan 1–9 dari 20 buku Cari Buku Perlu sumber digital? Cari kol"
+    },
+    {
+      "route": "/peminjaman-saya",
+      "url": "http://127.0.0.1:5173/peminjaman-saya",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Peminjaman Saya RP Raka Pratama Wijaya Portal Mahasiswa Belum ada peminjaman Pengajuan peminjaman Anda akan tampil di sini."
+    },
+    {
+      "route": "/riwayat-peminjaman",
+      "url": "http://127.0.0.1:5173/riwayat-peminjaman",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Riwayat Peminjaman RP Raka Pratama Wijaya Portal Mahasiswa Belum ada riwayat Riwayat peminjaman akan tampil di sini."
+    },
+    {
+      "route": "/bebas-pustaka",
+      "url": "http://127.0.0.1:5173/bebas-pustaka",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Bebas Pustaka RP Raka Pratama Wijaya Portal Mahasiswa Bebas Pustaka Ajukan Bebas Pustaka Belum ada pengajuan Ajukan surat keterangan bebas pustaka."
+    },
+    {
+      "route": "/konsultasi-pustakawan",
+      "url": "http://127.0.0.1:5173/konsultasi-pustakawan",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Konsultasi Pustakawan RP Raka Pratama Wijaya Portal Mahasiswa Konsultasi Pustakawan Kirim Tiket Belum ada tiket Tiket konsultasi Anda akan tampil di sini."
+    },
+    {
+      "route": "/notifikasi",
+      "url": "http://127.0.0.1:5173/notifikasi",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Notifikasi RP Raka Pratama Wijaya Portal Mahasiswa Tidak ada notifikasi Notifikasi layanan akan tampil di sini."
+    },
+    {
+      "route": "/profil",
+      "url": "http://127.0.0.1:5173/profil",
+      "body": "KALIBRASI FT Dashboard Cari Referensi Koleksi Digital Repositori Peminjaman Saya Riwayat Peminjaman Bebas Pustaka Konsultasi Pustakawan Notifikasi 3 Profil Keluar Portal Mahasiswa / Profil RP Raka Pratama Wijaya Portal Mahasiswa Profil Kelola informasi kontak, alamat, dan keamanan akun KALIBRASI FT Anda. RP Raka Pratama Wijaya E1E100001 Portal Mahasiswa Akun Aktif Fakultas Fakultas Teknik "
+    }
+  ],
+  "consoleErrors": [
+    "Warning: React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element.%s asChild aschild \n    at button\n    at Button (http://127.0.0.1:5173/src/components/ui.jsx?t=1798235456640:18:26)\n    at div\n    at Dashboard (http://127.0.0.1:5173/src/pages/Dashboard.jsx?t=1798237334581:26:20)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4582:5)\n    at RoleRoutes (http://127.0.0.1:5173/src/main.jsx?t=1798255029653:126:20)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx?t=1798237334581:107:28)\n    at AppRoute (http://127.0.0.1:5173/src/components/AppRoute.jsx?t=1798237334581:22:36)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4582:5)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:5263:5)\n    at AuthProvider (http://127.0.0.1:5173/src/context/AuthContext.jsx:22:32)\n    at QueryClientProvider (http://127.0.0.1:5173/node_modules/.vite/deps/@tanstack_react-query.js?v=de859da0:32:30)\n    at App",
+    "Warning: React does not recognize the `%s` prop on a DOM element. If you intentionally want it to appear in the DOM as a custom attribute, spell it as lowercase `%s` instead. If you accidentally passed it from a parent component, remove it from the DOM element.%s asChild aschild \n    at button\n    at Button (http://127.0.0.1:5173/src/components/ui.jsx?t=1798235456640:18:26)\n    at div\n    at Dashboard (http://127.0.0.1:5173/src/pages/Dashboard.jsx?t=1798237334581:26:20)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4582:5)\n    at RoleRoutes (http://127.0.0.1:5173/src/main.jsx?t=1798255029653:126:20)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Outlet (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4518:26)\n    at main\n    at div\n    at div\n    at DashboardLayout (http://127.0.0.1:5173/src/layouts/DashboardLayout.jsx?t=1798237334581:107:28)\n    at AppRoute (http://127.0.0.1:5173/src/components/AppRoute.jsx?t=1798237334581:22:36)\n    at RenderedRoute (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4112:5)\n    at Routes (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4582:5)\n    at Router (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:4525:15)\n    at BrowserRouter (http://127.0.0.1:5173/node_modules/.vite/deps/react-router-dom.js?v=de859da0:5263:5)\n    at AuthProvider (http://127.0.0.1:5173/src/context/AuthContext.jsx:22:32)\n    at QueryClientProvider (http://127.0.0.1:5173/node_modules/.vite/deps/@tanstack_react-query.js?v=de859da0:32:30)\n    at App"
+  ],
+  "badResponses": [],
+  "failedRequests": []
+}

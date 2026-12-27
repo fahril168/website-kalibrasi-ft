@@ -1,0 +1,307 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manajemen Pengguna — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+          <div class="leading-tight">
+            <span class="font-headline text-title-md text-primary block">KALIBRASI FT</span>
+            <span class="font-label text-label-sm text-on-surface-variant">Panel Administrator</span>
+          </div>
+        </div>
+        <nav class="p-3 flex flex-col gap-0.5" aria-label="Menu Administrator">
+          <a href="../admin-dashboard/DashboardAdmin.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Dashboard Admin</span></a>
+          <a href="../manajemen-pengguna/ManajemenPengguna.html" class="flex items-center gap-3 px-3 py-2 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="users" class="w-4 h-4"></i><span>Manajemen Pengguna</span></a>
+          <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="user-plus" class="w-4 h-4"></i><span>Tambah / Edit Pengguna</span></a>
+          <a href="../role-permission/RolePermission.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="shield-check" class="w-4 h-4"></i><span>Role &amp; Permission</span></a>
+          <a href="../program-studi/ProgramStudi.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="building-2" class="w-4 h-4"></i><span>Program Studi</span></a>
+          <a href="../master-data/MasterData.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="database" class="w-4 h-4"></i><span>Master Data</span></a>
+          <a href="../audit-log/AuditLog.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="activity" class="w-4 h-4"></i><span>Audit Log</span></a>
+          <a href="../pengaturan-sistem/PengaturanSistem.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="settings" class="w-4 h-4"></i><span>Pengaturan Sistem</span></a>
+          <a href="../profil-admin/ProfilAdmin.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="user-cog" class="w-4 h-4"></i><span>Profil Admin</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline">
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-danger hover:bg-danger-container font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="log-out" class="w-4 h-4"></i><span>Keluar</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant min-w-0">
+          <a href="../admin-dashboard/DashboardAdmin.html" class="hover:text-primary">Dashboard</a>
+          <span>/</span>
+          <span class="font-medium text-on-surface truncate">Manajemen Pengguna</span>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../profil-admin/ProfilAdmin.html" class="flex items-center gap-2.5 rounded-button p-1 hover:bg-surface-subtle focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">BS</div>
+            <div class="hidden sm:block leading-tight text-left">
+              <p class="font-label text-label-md text-on-surface">Budi Santoso, S.Kom.</p>
+              <p class="font-body text-body-sm text-on-surface-variant">Administrator Sistem</p>
+            </div>
+          </a>
+        </div>
+      </header>
+
+      <main class="p-4 sm:p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-on-surface">Manajemen Pengguna</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Kelola akun mahasiswa, pustakawan, pimpinan fakultas, dan administrator sistem.</p>
+          </div>
+          <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"><i data-lucide="user-plus" class="w-4 h-4"></i><span>Tambah Pengguna</span></a>
+        </div>
+
+        <!-- Filters -->
+        <section class="bg-surface border border-outline rounded-card p-4 flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
+          <div class="relative flex-1 min-w-0">
+            <i data-lucide="search" class="w-4 h-4 text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+            <input id="userSearch" type="search" placeholder="Cari nama, username, email, atau NIM/NIP..." class="w-full pl-10 pr-4 py-2.5 rounded-input border border-outline-strong bg-surface text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20">
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <select id="roleFilter" aria-label="Filter Peran" class="px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <option value>Semua Peran</option>
+              <option value="Mahasiswa">Mahasiswa</option>
+              <option value="Pustakawan">Pustakawan</option>
+              <option value="Pimpinan">Pimpinan</option>
+              <option value="Administrator">Administrator</option>
+            </select>
+            <select id="statusFilter" aria-label="Filter Status" class="px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <option value>Semua Status</option>
+              <option value="Aktif">Aktif</option>
+              <option value="Nonaktif">Nonaktif</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Users Table -->
+        <section class="bg-surface border border-outline rounded-card overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-subtle border-b border-outline">
+                <tr>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Nama</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Username &amp; Email</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Peran</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Program Studi</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Status</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface">Terdaftar</th>
+                  <th scope="col" class="px-5 py-3.5 font-label text-label-md text-on-surface text-right">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="userTableBody" class="divide-y divide-outline bg-surface">
+                <tr class="hover:bg-surface-subtle" data-role="Mahasiswa" data-status="Aktif">
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface font-medium">Raka Pratama Wijaya<br><span class="font-mono text-on-surface-variant font-normal">E1C122045</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface"><span class="font-mono">raka.wijaya</span><br><span class="text-on-surface-variant">raka.wijaya@student.uho.ac.id</span></td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Mahasiswa</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant">S1 Teknik Mesin</td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant tabular-nums">12 Agu 2022</td>
+                  <td class="px-5 py-3.5 text-right whitespace-nowrap">
+                    <div class="inline-flex items-center gap-2">
+                      <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-primary hover:bg-surface-subtle font-label text-label-sm">Edit</a>
+                      <button type="button" onclick="toggleUserStatus(this)" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-danger hover:bg-danger-container font-label text-label-sm">Nonaktifkan</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-subtle" data-role="Pustakawan" data-status="Aktif">
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface font-medium">Dra. Siti Aminah, M.Lib.<br><span class="font-mono text-on-surface-variant font-normal">197803142005012001</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface"><span class="font-mono">siti.aminah</span><br><span class="text-on-surface-variant">siti.aminah@uho.ac.id</span></td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Pustakawan</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant">Perpustakaan FT</td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant tabular-nums">04 Jan 2021</td>
+                  <td class="px-5 py-3.5 text-right whitespace-nowrap">
+                    <div class="inline-flex items-center gap-2">
+                      <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-primary hover:bg-surface-subtle font-label text-label-sm">Edit</a>
+                      <button type="button" onclick="toggleUserStatus(this)" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-danger hover:bg-danger-container font-label text-label-sm">Nonaktifkan</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-subtle" data-role="Pimpinan" data-status="Aktif">
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface font-medium">Dr. Ir. Hendra Gunawan, M.T.<br><span class="font-mono text-on-surface-variant font-normal">197211091999031004</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface"><span class="font-mono">hendra.gunawan</span><br><span class="text-on-surface-variant">hendra.gunawan@uho.ac.id</span></td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Pimpinan</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant">Dekanat FT</td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Aktif</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant tabular-nums">10 Feb 2021</td>
+                  <td class="px-5 py-3.5 text-right whitespace-nowrap">
+                    <div class="inline-flex items-center gap-2">
+                      <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-primary hover:bg-surface-subtle font-label text-label-sm">Edit</a>
+                      <button type="button" onclick="toggleUserStatus(this)" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-danger hover:bg-danger-container font-label text-label-sm">Nonaktifkan</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr class="hover:bg-surface-subtle" data-role="Mahasiswa" data-status="Nonaktif">
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface font-medium">Ahmad Fauzan<br><span class="font-mono text-on-surface-variant font-normal">E1B119012</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface"><span class="font-mono">ahmad.fauzan</span><br><span class="text-on-surface-variant">ahmad.fauzan@student.uho.ac.id</span></td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Mahasiswa</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant">S1 Arsitektur</td>
+                  <td class="px-5 py-3.5"><span class="px-2.5 py-1 rounded-full bg-danger-container text-on-danger-container font-label text-label-sm">Nonaktif</span></td>
+                  <td class="px-5 py-3.5 font-body text-body-sm text-on-surface-variant tabular-nums">19 Agu 2019</td>
+                  <td class="px-5 py-3.5 text-right whitespace-nowrap">
+                    <div class="inline-flex items-center gap-2">
+                      <a href="../tambah-edit-pengguna/TambahEditPengguna.html" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-primary hover:bg-surface-subtle font-label text-label-sm">Edit</a>
+                      <button type="button" onclick="toggleUserStatus(this)" class="px-2.5 py-1.5 rounded-button border border-outline-strong text-on-success-container hover:bg-success-container font-label text-label-sm">Aktifkan</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="px-5 py-3.5 border-t border-outline flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p class="font-body text-body-sm text-on-surface-variant">Menampilkan 1–4 dari 3.418 pengguna</p>
+            <div class="flex items-center gap-1.5">
+              <button type="button" class="px-3 py-1.5 rounded-button border border-outline-strong bg-surface text-on-surface-variant hover:bg-surface-subtle font-label text-label-sm">Sebelumnya</button>
+              <button type="button" class="px-3 py-1.5 rounded-button bg-primary text-on-primary font-label text-label-sm">1</button>
+              <button type="button" class="px-3 py-1.5 rounded-button border border-outline-strong bg-surface text-on-surface hover:bg-surface-subtle font-label text-label-sm">2</button>
+              <button type="button" class="px-3 py-1.5 rounded-button border border-outline-strong bg-surface text-on-surface hover:bg-surface-subtle font-label text-label-sm">Berikutnya</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+  <script>
+    lucide.createIcons();
+    const searchInput = document.getElementById('userSearch');
+    const roleFilter = document.getElementById('roleFilter');
+    const statusFilter = document.getElementById('statusFilter');
+    const rows = document.querySelectorAll('#userTableBody tr');
+    function filterRows() {
+      const q = searchInput.value.toLowerCase();
+      const role = roleFilter.value;
+      const status = statusFilter.value;
+      rows.forEach(row => {
+        const text = row.textContent.toLowerCase();
+        const matchQ = !q || text.includes(q);
+        const matchRole = !role || row.dataset.role === role;
+        const matchStatus = !status || row.dataset.status === status;
+        row.style.display = (matchQ && matchRole && matchStatus) ? '' : 'none';
+      });
+    }
+    searchInput.addEventListener('input', filterRows);
+    roleFilter.addEventListener('change', filterRows);
+    statusFilter.addEventListener('change', filterRows);
+    function toggleUserStatus(btn) {
+      const row = btn.closest('tr');
+      const badge = row.children[4].querySelector('span');
+      const isAktif = row.dataset.status === 'Aktif';
+      row.dataset.status = isAktif ? 'Nonaktif' : 'Aktif';
+      badge.textContent = isAktif ? 'Nonaktif' : 'Aktif';
+      badge.className = isAktif
+        ? 'px-2.5 py-1 rounded-full bg-danger-container text-on-danger-container font-label text-label-sm'
+        : 'px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+      btn.textContent = isAktif ? 'Aktifkan' : 'Nonaktifkan';
+      btn.className = isAktif
+        ? 'px-2.5 py-1.5 rounded-button border border-outline-strong text-on-success-container hover:bg-success-container font-label text-label-sm'
+        : 'px-2.5 py-1.5 rounded-button border border-outline-strong text-danger hover:bg-danger-container font-label text-label-sm';
+    }
+  </script>
+
+
+</body></html>

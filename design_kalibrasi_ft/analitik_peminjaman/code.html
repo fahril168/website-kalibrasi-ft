@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analitik Peminjaman — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+          <div class="leading-tight">
+            <span class="font-headline text-title-md text-primary block">KALIBRASI FT</span>
+            <span class="font-label text-label-sm text-on-surface-variant">Panel Pimpinan</span>
+          </div>
+        </div>
+        <nav class="p-3 flex flex-col gap-0.5" aria-label="Menu Pimpinan">
+          <a href="../executive-dashboard/ExecutiveDashboard.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md"><i data-lucide="bar-chart-2" class="w-4 h-4"></i><span>Executive Dashboard</span></a>
+          <a href="../analitik-koleksi/AnalitikKoleksi.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md"><i data-lucide="book-open" class="w-4 h-4"></i><span>Analitik Koleksi</span></a>
+          <a href="../analitik-peminjaman/AnalitikPeminjaman.html" class="flex items-center gap-3 px-3 py-2 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-md"><i data-lucide="trending-up" class="w-4 h-4"></i><span>Analitik Peminjaman</span></a>
+          <a href="../analitik-digital/AnalitikDigital.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md"><i data-lucide="file-digit" class="w-4 h-4"></i><span>Analitik Digital</span></a>
+          <a href="../analitik-bebas-pustaka/AnalitikBebasPustaka.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md"><i data-lucide="file-check-2" class="w-4 h-4"></i><span>Analitik Bebas Pustaka</span></a>
+          <a href="../kepuasan-pengguna/KepuasanPengguna.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-md"><i data-lucide="smile" class="w-4 h-4"></i><span>Kepuasan Pengguna</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline">
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-danger hover:bg-danger-container font-label text-label-md"><i data-lucide="log-out" class="w-4 h-4"></i><span>Keluar</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant min-w-0">
+          <a href="../executive-dashboard/ExecutiveDashboard.html" class="hover:text-primary">Executive Dashboard</a>
+          <span>/</span>
+          <span class="font-medium text-on-surface truncate">Analitik Peminjaman</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">HG</div>
+          <div class="hidden sm:block leading-tight">
+            <p class="font-label text-label-md text-on-surface">Dr. Ir. Hendra Gunawan, M.T.</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Dekan Fakultas Teknik</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-4 sm:p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-on-surface">Analitik Peminjaman</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Tren peminjaman bulanan, rasio buku aktif vs dikembalikan, pola keterlambatan, dan perbandingan program studi.</p>
+        </div>
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-surface border border-outline rounded-card p-5">
+            <span class="font-label text-label-md text-on-surface-variant">Total Peminjaman (2026)</span>
+            <p class="font-headline text-headline-md text-on-surface mt-1 tabular-nums">4.285</p>
+            <p class="font-body text-body-sm text-on-success-container mt-1">+8,7% dibanding 2025</p>
+          </div>
+          <div class="bg-surface border border-outline rounded-card p-5">
+            <span class="font-label text-label-md text-on-surface-variant">Sedang Dipinjam (Aktif)</span>
+            <p class="font-headline text-headline-md text-on-surface mt-1 tabular-nums">318</p>
+            <p class="font-body text-body-sm text-on-surface-variant mt-1">7,4% dari total tahunan</p>
+          </div>
+          <div class="bg-surface border border-outline rounded-card p-5">
+            <span class="font-label text-label-md text-on-surface-variant">Sudah Dikembalikan</span>
+            <p class="font-headline text-headline-md text-on-surface mt-1 tabular-nums">3.953</p>
+            <p class="font-body text-body-sm text-on-success-container mt-1">96,4% tepat waktu</p>
+          </div>
+          <div class="bg-surface border border-outline rounded-card p-5">
+            <span class="font-label text-label-md text-on-surface-variant">Keterlambatan Aktif</span>
+            <p class="font-headline text-headline-md text-danger mt-1 tabular-nums">14</p>
+            <p class="font-body text-body-sm text-on-warning-container mt-1">Rata-rata terlambat 3,2 hari</p>
+          </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <section class="lg:col-span-7 bg-surface border border-outline rounded-card p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-title-lg text-on-surface">Perbandingan Peminjaman per Program Studi</h2>
+            <div class="flex flex-col gap-3.5">
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span class="font-medium">Teknik Mesin</span><span class="tabular-nums text-on-surface-variant">1.120 pinjaman (32 terlambat)</span></div>
+                <div class="w-full h-2.5 bg-surface-subtle rounded-full overflow-hidden"><div class="h-full bg-primary rounded-full" style="width:86%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span class="font-medium">Teknik Sipil</span><span class="tabular-nums text-on-surface-variant">980 pinjaman (24 terlambat)</span></div>
+                <div class="w-full h-2.5 bg-surface-subtle rounded-full overflow-hidden"><div class="h-full bg-secondary rounded-full" style="width:76%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span class="font-medium">Teknik Informatika</span><span class="tabular-nums text-on-surface-variant">915 pinjaman (18 terlambat)</span></div>
+                <div class="w-full h-2.5 bg-surface-subtle rounded-full overflow-hidden"><div class="h-full bg-accent rounded-full" style="width:70%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span class="font-medium">Teknik Elektro</span><span class="tabular-nums text-on-surface-variant">740 pinjaman (15 terlambat)</span></div>
+                <div class="w-full h-2.5 bg-surface-subtle rounded-full overflow-hidden"><div class="h-full bg-primary rounded-full" style="width:58%"></div></div>
+              </div>
+              <div>
+                <div class="flex justify-between text-body-sm mb-1"><span class="font-medium">Arsitektur</span><span class="tabular-nums text-on-surface-variant">530 pinjaman (11 terlambat)</span></div>
+                <div class="w-full h-2.5 bg-surface-subtle rounded-full overflow-hidden"><div class="h-full bg-secondary rounded-full" style="width:42%"></div></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="lg:col-span-5 bg-surface border border-outline rounded-card p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-title-lg text-on-surface">Pola Keterlambatan</h2>
+            <div class="flex flex-col gap-3">
+              <div class="flex items-center justify-between p-3 rounded-card bg-surface-subtle">
+                <span class="font-body text-body-sm text-on-surface">Terlambat 1–3 hari</span>
+                <span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">68% kasus</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-card bg-surface-subtle">
+                <span class="font-body text-body-sm text-on-surface">Terlambat 4–7 hari</span>
+                <span class="px-2.5 py-1 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">24% kasus</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-card bg-surface-subtle">
+                <span class="font-body text-body-sm text-on-surface">Terlambat &gt; 7 hari</span>
+                <span class="px-2.5 py-1 rounded-full bg-danger-container text-on-danger-container font-label text-label-sm">8% kasus</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script>lucide.createIcons();</script>
+
+
+</body></html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencarian Referensi — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Student Sidebar -->
+    <aside id="student-sidebar" class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center justify-between gap-2">
+          <a href="../landing-page/LandingPage.html" class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+            <span class="sidebar-label font-headline text-title-md text-primary whitespace-nowrap">KALIBRASI FT</span>
+          </a>
+        </div>
+        <nav class="p-3 flex flex-col gap-1" aria-label="Menu Mahasiswa">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4 shrink-0"></i><span>Dashboard</span></a>
+          <a href="PencarianReferensi.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-lg"><i data-lucide="search" class="w-4 h-4 shrink-0"></i><span>Cari Referensi</span></a>
+          <a href="../koleksi-digital/KoleksiDigital.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="book-open" class="w-4 h-4 shrink-0"></i><span>Koleksi Digital</span></a>
+          <a href="../repositori-karya-ilmiah/RepositoriKaryaIlmiah.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Repositori</span></a>
+          <a href="../peminjaman-saya/PeminjamanSaya.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="book-marked" class="w-4 h-4 shrink-0"></i><span>Peminjaman Saya</span></a>
+          <a href="../riwayat-peminjaman/RiwayatPeminjaman.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="history" class="w-4 h-4 shrink-0"></i><span>Riwayat Peminjaman</span></a>
+          <a href="../bebas-pustaka/BebasPustaka.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="file-check-2" class="w-4 h-4 shrink-0"></i><span>Bebas Pustaka</span></a>
+          <a href="../konsultasi-pustakawan/KonsultasiPustakawan.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="message-square" class="w-4 h-4 shrink-0"></i><span>Konsultasi Pustakawan</span></a>
+          <a href="../notifikasi/Notifikasi.html" class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><span class="flex items-center gap-3"><i data-lucide="bell" class="w-4 h-4 shrink-0"></i><span>Notifikasi</span></span><span class="px-1.5 py-0.5 rounded-full bg-danger text-on-primary text-label-sm tabular-nums">3</span></a>
+          <a href="../profil-mahasiswa/ProfilMahasiswa.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="user" class="w-4 h-4 shrink-0"></i><span>Profil</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline">
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-danger hover:bg-danger-container font-label text-label-lg"><i data-lucide="log-out" class="w-4 h-4 shrink-0"></i><span>Keluar</span></a>
+      </div>
+    </aside>
+
+    <!-- Main Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+          <a href="../student-dashboard/StudentDashboard.html" class="hover:text-primary">Portal Mahasiswa</a>
+          <span>/</span>
+          <span class="text-on-surface font-medium">Pencarian Referensi</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <a href="../notifikasi/Notifikasi.html" aria-label="Notifikasi" class="relative w-10 h-10 rounded-button border border-outline bg-surface text-on-surface hover:bg-surface-subtle flex items-center justify-center"><i data-lucide="bell" class="w-4 h-4"></i><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-danger"></span></a>
+          <a href="../profil-mahasiswa/ProfilMahasiswa.html" class="flex items-center gap-2.5 pl-2 border-l border-outline">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">RP</div>
+            <div class="hidden sm:flex flex-col"><span class="font-label text-label-md text-on-surface leading-tight">Raka Pratama Wijaya</span><span class="font-mono text-label-sm text-on-surface-variant leading-tight tabular-nums">E1C122045</span></div>
+          </a>
+        </div>
+      </header>
+
+      <main class="p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h1 class="font-headline text-headline-lg text-on-surface">Pencarian Referensi</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Pencarian terpadu buku teks, koleksi digital, dan repositori karya ilmiah FT UHO.</p>
+          </div>
+          <span id="ref-count" class="font-label text-label-md text-on-surface-variant tabular-nums">Menampilkan 6 referensi</span>
+        </div>
+
+        <!-- Advanced Search Panel -->
+        <section class="bg-surface border border-outline rounded-card p-5 flex flex-col gap-4">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-3">
+            <div class="lg:col-span-6 relative flex items-center">
+              <i data-lucide="search" class="w-4 h-4 text-on-surface-variant absolute left-3.5 pointer-events-none"></i>
+              <input id="ref-q" type="search" placeholder="Kata kunci judul, pengarang, ISBN, atau subjek..." class="w-full pl-10 pr-4 py-2.5 rounded-input border border-outline-strong bg-background text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            </div>
+            <select id="ref-type" aria-label="Jenis Referensi" class="lg:col-span-2 px-3 py-2.5 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+              <option value>Semua Sumber</option>
+              <option value="Buku Cetak">Buku Cetak</option>
+              <option value="Koleksi Digital">Koleksi Digital</option>
+              <option value="Karya Ilmiah">Karya Ilmiah</option>
+            </select>
+            <select id="ref-prodi" aria-label="Program Studi" class="lg:col-span-2 px-3 py-2.5 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+              <option value>Semua Prodi</option>
+              <option value="Teknik Mesin">Teknik Mesin</option>
+              <option value="Teknik Sipil">Teknik Sipil</option>
+              <option value="Teknik Elektro">Teknik Elektro</option>
+              <option value="Teknik Informatika">Teknik Informatika</option>
+            </select>
+            <select id="ref-sort" aria-label="Urutkan" class="lg:col-span-2 px-3 py-2.5 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+              <option value="relevan">Paling Relevan</option>
+              <option value="terbaru">Terbaru (2026)</option>
+            </select>
+          </div>
+        </section>
+
+        <!-- Results Grid -->
+        <section id="ref-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Buku Cetak" data-prodi="Teknik Mesin">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Buku Cetak</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Tersedia (4)</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Termodinamika Teknik &amp; Sistem Termal</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Dr. Ir. Hendra Kusuma, M.T. · Teknik Mesin · 2025</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">Rak B-04 · 621.402</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-buku/DetailBuku.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <button type="button" class="ajukan-btn px-3.5 py-1.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md cursor-pointer">Ajukan Pinjam</button>
+            </div>
+          </article>
+
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Koleksi Digital" data-prodi="Teknik Mesin">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Koleksi Digital</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Panduan Praktis Metode Elemen Hingga</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Dr. Ir. Hendra Kusuma, M.T. · Teknik Mesin · 2025</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">PDF · 4.8 MB</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-koleksi-digital/DetailKoleksiDigital.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <a href="../detail-koleksi-digital/DetailKoleksiDigital.html" class="px-3.5 py-1.5 rounded-button bg-secondary text-on-secondary font-label text-label-md">Baca Online</a>
+            </div>
+          </article>
+
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Karya Ilmiah" data-prodi="Teknik Informatika">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Karya Ilmiah</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Optimasi Deteksi Retakan Jalan Berbasis Vision Transformer</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Nadia Kusumawardhani · Teknik Informatika · 2026</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">Skripsi · 6.2 MB</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="px-3.5 py-1.5 rounded-button border border-outline-strong bg-surface text-primary font-label text-label-md">Unduh PDF</a>
+            </div>
+          </article>
+
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Buku Cetak" data-prodi="Teknik Sipil">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Buku Cetak</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Tersedia (3)</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Rekayasa Struktur Beton Prategang</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Prof. Dr. Ratna Dewi, S.T., M.Sc. · Teknik Sipil · 2025</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">Rak A-12 · 624.183</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-buku/DetailBuku.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <button type="button" class="ajukan-btn px-3.5 py-1.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md cursor-pointer">Ajukan Pinjam</button>
+            </div>
+          </article>
+
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Buku Cetak" data-prodi="Teknik Elektro">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Buku Cetak</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">Dipinjam Semua</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Sistem Kendali Digital &amp; Otomasi</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Ir. Bagas Santoso, Ph.D. · Teknik Elektro · 2026</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">Rak C-08 · 629.89</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-buku/DetailBuku.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <button type="button" disabled class="px-3.5 py-1.5 rounded-button bg-surface-subtle text-on-surface-variant font-label text-label-md cursor-not-allowed">Antre</button>
+            </div>
+          </article>
+
+          <article class="ref-card bg-surface border border-outline rounded-card p-5 flex flex-col justify-between gap-4" data-type="Koleksi Digital" data-prodi="Teknik Elektro">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Koleksi Digital</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+              </div>
+              <h2 class="font-title text-title-md text-on-surface">Modul Praktikum Mikrokontroler &amp; IoT Industri</h2>
+              <p class="font-body text-body-sm text-on-surface-variant">Lab Kendali FT · Teknik Elektro · 2025</p>
+              <p class="font-mono text-label-sm text-on-surface-variant">PDF · 3.1 MB</p>
+            </div>
+            <div class="pt-3 border-t border-outline flex items-center justify-between">
+              <a href="../detail-koleksi-digital/DetailKoleksiDigital.html" class="font-label text-label-md text-primary hover:underline">Lihat Detail</a>
+              <a href="../detail-koleksi-digital/DetailKoleksiDigital.html" class="px-3.5 py-1.5 rounded-button bg-secondary text-on-secondary font-label text-label-md">Baca Online</a>
+            </div>
+          </article>
+        </section>
+
+        <div id="ref-toast" hidden role="status" class="fixed bottom-5 right-5 z-50 bg-primary text-on-primary px-4 py-3 rounded-card shadow-lg font-body text-body-sm"></div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      const q = document.getElementById('ref-q');
+      const t = document.getElementById('ref-type');
+      const p = document.getElementById('ref-prodi');
+      const cards = Array.from(document.querySelectorAll('.ref-card'));
+      const count = document.getElementById('ref-count');
+      function filter() {
+        const qv = q.value.trim().toLowerCase();
+        let vis = 0;
+        cards.forEach(c => {
+          const ok = (!qv || c.textContent.toLowerCase().includes(qv)) && (!t.value || c.dataset.type === t.value) && (!p.value || c.dataset.prodi === p.value);
+          c.hidden = !ok;
+          if (ok) vis++;
+        });
+        count.textContent = 'Menampilkan ' + vis + ' referensi';
+      }
+      [q, t, p].forEach(el => { el.addEventListener('input', filter); el.addEventListener('change', filter); });
+      const toast = document.getElementById('ref-toast');
+      document.querySelectorAll('.ajukan-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          toast.textContent = 'Permohonan peminjaman ditambahkan ke daftar menunggu (simulasi).';
+          toast.hidden = false;
+          setTimeout(() => { toast.hidden = true; }, 3000);
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

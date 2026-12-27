@@ -1,0 +1,267 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Mahasiswa — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <aside class="hidden lg:flex w-60 shrink-0 bg-surface border-r border-outline flex-col justify-between min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div>
+        <div class="h-16 px-5 border-b border-outline flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center shrink-0"><i data-lucide="library" class="w-4 h-4"></i></div>
+          <span class="font-headline text-title-md text-primary">KALIBRASI FT</span>
+        </div>
+        <nav class="p-3 flex flex-col gap-1" aria-label="Menu Mahasiswa">
+          <a href="../student-dashboard/StudentDashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="layout-dashboard" class="w-4 h-4"></i><span>Dashboard</span></a>
+          <a href="../pencarian-referensi/PencarianReferensi.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="search" class="w-4 h-4"></i><span>Cari Referensi</span></a>
+          <a href="../peminjaman-saya/PeminjamanSaya.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="book-marked" class="w-4 h-4"></i><span>Peminjaman Saya</span></a>
+          <a href="../riwayat-peminjaman/RiwayatPeminjaman.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="history" class="w-4 h-4"></i><span>Riwayat Peminjaman</span></a>
+          <a href="../bebas-pustaka/BebasPustaka.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="file-check-2" class="w-4 h-4"></i><span>Bebas Pustaka</span></a>
+          <a href="../konsultasi-pustakawan/KonsultasiPustakawan.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg"><i data-lucide="message-square" class="w-4 h-4"></i><span>Konsultasi Pustakawan</span></a>
+          <a href="../notifikasi/Notifikasi.html" class="flex items-center justify-between px-3 py-2.5 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface font-label text-label-lg">
+            <span class="flex items-center gap-3"><i data-lucide="bell" class="w-4 h-4"></i><span>Notifikasi</span></span>
+            <span class="px-2 py-0.5 rounded-full bg-danger-container text-on-danger-container font-label text-label-sm">3</span>
+          </a>
+          <a href="ProfilMahasiswa.html" class="flex items-center gap-3 px-3 py-2.5 rounded-button bg-secondary-container text-on-secondary-container font-label text-label-lg"><i data-lucide="user" class="w-4 h-4"></i><span>Profil</span></a>
+        </nav>
+      </div>
+      <div class="p-4 border-t border-outline">
+        <a href="../login/Login.html" class="flex items-center gap-3 px-3 py-2 rounded-button text-danger hover:bg-danger-container font-label text-label-lg"><i data-lucide="log-out" class="w-4 h-4"></i><span>Keluar</span></a>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-20 h-16 bg-surface border-b border-outline px-4 sm:px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-2 text-body-sm text-on-surface-variant truncate">
+          <a href="../student-dashboard/StudentDashboard.html" class="hover:text-primary shrink-0">Portal Mahasiswa</a>
+          <span>/</span>
+          <span class="text-on-surface font-medium truncate">Profil Mahasiswa</span>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <a href="../notifikasi/Notifikasi.html" class="relative p-2 rounded-button text-on-surface-variant hover:bg-surface-subtle hover:text-on-surface" aria-label="Notifikasi">
+            <i data-lucide="bell" class="w-5 h-5"></i>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-danger"></span>
+          </a>
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center font-label text-label-md">RP</div>
+            <span class="hidden sm:inline font-label text-label-md text-on-surface">Raka Pratama Wijaya</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-4 sm:p-6 max-w-[1280px] w-full mx-auto flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-on-surface">Profil Mahasiswa</h1>
+          <p class="font-body text-body-md text-on-surface-variant">Kelola informasi akademik, kontak pribadi, dan keamanan akun KALIBRASI FT Anda.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Identity Card -->
+          <section class="lg:col-span-4 bg-surface border border-outline rounded-card p-6 flex flex-col items-center text-center gap-4">
+            <div class="w-24 h-24 rounded-full bg-primary text-on-primary flex items-center justify-center font-headline text-headline-lg">RP</div>
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface">Raka Pratama Wijaya</h2>
+              <p class="font-mono text-mono-md text-primary mt-0.5">E1C122045</p>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1">S1 Teknik Mesin · Angkatan 2022</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Anggota Aktif Perpustakaan</span>
+
+            <div class="w-full pt-4 border-t border-outline flex flex-col gap-2.5 text-left text-body-sm">
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Fakultas</span>
+                <span class="font-medium text-on-surface">Fakultas Teknik</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Semester Berjalan</span>
+                <span class="font-medium text-on-surface">Semester 9</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Dosen PA</span>
+                <span class="font-medium text-on-surface">Ir. Hendra Kusuma, M.T.</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Profile Edit & Password Forms -->
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <section class="bg-surface border border-outline rounded-card p-6 flex flex-col gap-5">
+              <h2 class="font-headline text-title-lg text-on-surface">Informasi Kontak &amp; Akademik</h2>
+              <div id="profileAlert" class="hidden p-3 rounded-card bg-success-container text-on-success-container font-label text-label-md items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                <span>Perubahan profil berhasil disimpan.</span>
+              </div>
+              <form id="profileForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="fullName" class="block font-label text-label-md text-on-surface mb-1">Nama Lengkap</label>
+                  <input id="fullName" type="text" value="Raka Pratama Wijaya" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-background text-on-surface-variant text-body-md" readonly>
+                </div>
+                <div>
+                  <label for="nimField" class="block font-label text-label-md text-on-surface mb-1">NIM</label>
+                  <input id="nimField" type="text" value="E1C122045" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-background text-on-surface-variant font-mono text-mono-md" readonly>
+                </div>
+                <div>
+                  <label for="emailField" class="block font-label text-label-md text-on-surface mb-1">Email Universitas</label>
+                  <input id="emailField" type="email" value="raka.pratama@uho.ac.id" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <label for="phoneField" class="block font-label text-label-md text-on-surface mb-1">Nomor WhatsApp</label>
+                  <input id="phoneField" type="tel" value="0812-4567-8910" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div class="sm:col-span-2">
+                  <label for="addressField" class="block font-label text-label-md text-on-surface mb-1">Alamat Domisili</label>
+                  <input id="addressField" type="text" value="Jl. HEA Mokodompit No. 42, Kel. Lalolara, Kec. Kambu, Kendari" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div class="sm:col-span-2 flex justify-end pt-2">
+                  <button type="submit" class="px-5 py-2.5 rounded-button bg-primary text-on-primary hover:bg-secondary font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">Simpan Perubahan</button>
+                </div>
+              </form>
+            </section>
+
+            <section class="bg-surface border border-outline rounded-card p-6 flex flex-col gap-5">
+              <h2 class="font-headline text-title-lg text-on-surface">Pengaturan Kata Sandi</h2>
+              <div id="pwdAlert" class="hidden p-3 rounded-card bg-success-container text-on-success-container font-label text-label-md items-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+                <span>Kata sandi akun berhasil diperbarui.</span>
+              </div>
+              <form id="pwdForm" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="sm:col-span-2">
+                  <label for="currPwd" class="block font-label text-label-md text-on-surface mb-1">Kata Sandi Saat Ini</label>
+                  <input id="currPwd" type="password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <label for="newPwd" class="block font-label text-label-md text-on-surface mb-1">Kata Sandi Baru</label>
+                  <input id="newPwd" type="password" required placeholder="Minimal 8 karakter" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div>
+                  <label for="confPwd" class="block font-label text-label-md text-on-surface mb-1">Konfirmasi Kata Sandi Baru</label>
+                  <input id="confPwd" type="password" required placeholder="Ulangi kata sandi baru" class="w-full px-3.5 py-2.5 rounded-input border border-outline-strong bg-surface text-on-surface text-body-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                </div>
+                <div class="sm:col-span-2 flex justify-end pt-2">
+                  <button type="submit" class="px-5 py-2.5 rounded-button border border-outline-strong bg-surface text-primary hover:bg-surface-subtle font-label text-label-md focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">Perbarui Kata Sandi</button>
+                </div>
+              </form>
+            </section>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      document.getElementById('profileForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const alert = document.getElementById('profileAlert');
+        alert.classList.remove('hidden');
+        alert.classList.add('flex');
+      });
+      document.getElementById('pwdForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const alert = document.getElementById('pwdAlert');
+        alert.classList.remove('hidden');
+        alert.classList.add('flex');
+        e.target.reset();
+      });
+    });
+  </script>
+
+
+</body></html>

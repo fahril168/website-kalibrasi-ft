@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 1.8cm 2cm; }
+  body { font-family: "Times New Roman", serif; font-size: 11pt; line-height: 1.45; color: #000; }
+  .letterhead { width: 100%; border-collapse: collapse; }
+  .letterhead td { vertical-align: middle; padding: 0 4px; }
+  .logo { width: 78px; height: 82px; }
+  .institution { text-align: center; line-height: 1.15; }
+  .institution .ministry { font-size: 11pt; }
+  .institution .university { font-size: 13pt; margin-top: 4px; }
+  .institution .faculty { font-size: 13pt; font-weight: bold; margin-top: 2px; }
+  .institution .address { font-size: 8pt; line-height: 1.2; margin-top: 6px; }
+  .rule { border-top: 2px solid #000; margin: 8px 0 18px; }
+  .judul { text-align: center; font-weight: bold; font-size: 14pt; text-decoration: underline; margin-top: 12px; }
+  .nomor { text-align: center; font-weight: bold; margin-bottom: 18px; }
+  td { vertical-align: top; padding: 1px 3px; }
+</style>
+</head>
+<body>
+  <table class="letterhead">
+    <tr>
+      <td style="width: 90px;"><img class="logo" src="{{ logo }}"/></td>
+      <td class="institution">
+        <div class="ministry">KEMENTERIAN PENDIDIKAN TINGGI, SAINS,<br/>DAN TEKNOLOGI</div>
+        <div class="university">UNIVERSITAS HALU OLEO</div>
+        <div class="faculty">FAKULTAS TEKNIK</div>
+        <div class="address">
+          Kampus Hijau Bumi Tridharma Anduonohu, Jalan H.E.A. Mokodompit<br/>
+          Telepon/Fax (0401) 3195287 Kendari 93232<br/>
+          Laman http://www.eng.uho.ac.id
+        </div>
+      </td>
+    </tr>
+  </table>
+  <div class="rule"></div>
+
+  <div class="judul">KETERANGAN BEBAS PUSTAKA</div>
+  <div class="nomor">No : {{ nomor_surat }}</div>
+
+  <p>Yang bertanda tangan di bawah ini, menyatakan bahwa :</p>
+  <table style="margin-left: 8px;">
+    <tr><td width="130">Nama</td><td width="10">:</td><td>{{ nama }}</td></tr>
+    <tr><td>Stambuk</td><td>:</td><td>{{ stambuk }}</td></tr>
+    <tr><td>Jurusan / Prog. Studi</td><td>:</td><td>{{ prodi }}</td></tr>
+    <tr><td>Alamat</td><td>:</td><td>{{ alamat }}</td></tr>
+  </table>
+
+  <p>Telah bebas dari semua masalah koleksi / inventaris yang berhubungan dengan Perpustakaan Fakultas Teknik dan yang bersangkutan dapat mengikuti ujian proyek akhir.</p>
+  <p>Demikian surat keterangan ini diberikan untuk digunakan sebagaimana mestinya.</p>
+
+  <table width="100%" style="margin-top: 14px;">
+    <tr>
+      <td width="52%"></td>
+      <td>
+        Kendari, {{ tanggal_disetujui }}<br/>
+        {{ pejabat_jabatan | default('Koordinator Ruang Baca Fakultas Teknik') }},<br/>
+        <img src="{{ qr_code }}" width="80" height="80"/><br/>
+        <i style="font-size: 8pt;">Ditandatangani secara elektronik</i><br/>
+        <b><u>{{ pejabat_nama | default('Wisdha Ahdiani, S.T., M.Sc') }}</u></b><br/>
+        {% if pejabat_nip %}<b>NIP.{{ pejabat_nip }}</b>{% endif %}
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

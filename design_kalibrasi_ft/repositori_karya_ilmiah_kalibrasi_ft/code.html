@@ -1,0 +1,335 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repositori Karya Ilmiah — KALIBRASI FT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#173B63',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D3E3FF',
+        'on-primary-container': '#001C39',
+        'secondary': '#3276B7',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EAF1FF',
+        'on-secondary-container': '#003258',
+        'accent': '#20A69A',
+        'accent-container': '#E6F7F5',
+        'on-accent-container': '#00504A',
+        'background': '#F5F7FA',
+        'on-background': '#172B3A',
+        'surface': '#FFFFFF',
+        'on-surface': '#172B3A',
+        'surface-subtle': '#F1F5F9',
+        'on-surface-variant': '#5B6B80',
+        'outline': '#E2E8F0',
+        'outline-strong': '#CBD5E1',
+        'success': '#128758',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#9C6E1D',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#C94D4D',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'input': '10px',
+        'button': '10px',
+        'card': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>[hidden] { display: none !important; }</style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Public Navbar -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline">
+      <div class="max-w-[1280px] mx-auto px-6 h-16 flex items-center justify-between gap-4">
+        <a href="../landing-page/LandingPage.html" class="flex items-center gap-3 shrink-0">
+          <div class="w-9 h-9 rounded-button bg-primary text-on-primary flex items-center justify-center">
+            <i data-lucide="library" class="w-5 h-5"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight">KALIBRASI FT</span>
+            <span class="font-label text-label-sm text-on-surface-variant leading-tight">Perpustakaan FT UHO</span>
+          </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navigasi Publik">
+          <a href="../landing-page/LandingPage.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors">Beranda</a>
+          <a href="../katalog-buku/KatalogBuku.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors">Katalog Buku</a>
+          <a href="../koleksi-digital/KoleksiDigital.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors">Koleksi Digital</a>
+          <a href="RepositoriKaryaIlmiah.html" class="font-label text-label-lg text-primary font-semibold">Repositori</a>
+          <a href="../landing-page/LandingPage.html#tentang" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors">Tentang Perpustakaan</a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <a href="../login/Login.html" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-button bg-primary text-on-primary hover:bg-secondary transition-colors">
+            <i data-lucide="log-in" class="w-4 h-4"></i>
+            <span class="font-label text-label-lg">Masuk Portal</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto px-6 py-8 flex flex-col gap-6">
+      <section class="flex flex-col gap-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Repositori Karya Ilmiah</h1>
+            <p class="font-body text-body-md text-on-surface-variant">Skripsi, tesis, laporan penelitian dosen, dan tugas akhir mahasiswa Fakultas Teknik.</p>
+          </div>
+          <span id="repo-count" class="font-label text-label-md text-on-surface-variant tabular-nums">Menampilkan 4 dari 3.910 karya ilmiah</span>
+        </div>
+
+        <div class="bg-surface border border-outline rounded-card p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3">
+          <div class="lg:col-span-5 relative flex items-center">
+            <i data-lucide="search" class="w-4 h-4 text-on-surface-variant absolute left-3.5 pointer-events-none"></i>
+            <input id="repo-search" type="search" placeholder="Cari judul penelitian, penulis, atau dosen pembimbing..." class="w-full pl-10 pr-4 py-2 rounded-input border border-outline-strong bg-background text-body-sm text-on-surface placeholder:text-on-surface-variant focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+          </div>
+          <select id="repo-type" aria-label="Jenis Karya Ilmiah" class="lg:col-span-2 px-3 py-2 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <option value>Semua Jenis</option>
+            <option value="Skripsi">Skripsi</option>
+            <option value="Tesis">Tesis</option>
+            <option value="Penelitian Dosen">Penelitian Dosen</option>
+          </select>
+          <select id="repo-prodi" aria-label="Program Studi" class="lg:col-span-3 px-3 py-2 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <option value>Semua Program Studi</option>
+            <option value="Teknik Informatika">Teknik Informatika</option>
+            <option value="Teknik Sipil">Teknik Sipil</option>
+            <option value="Teknik Elektro">Teknik Elektro</option>
+            <option value="Teknik Mesin">Teknik Mesin</option>
+          </select>
+          <select id="repo-year" aria-label="Tahun Publikasi" class="lg:col-span-2 px-3 py-2 rounded-input border border-outline-strong bg-surface text-body-sm text-on-surface focus:border-secondary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            <option value>Semua Tahun</option>
+            <option value="2026">2026</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Repository List -->
+      <section id="repo-list" class="flex flex-col gap-4">
+        <article class="repo-item bg-surface border border-outline rounded-card p-6 flex flex-col gap-3" data-type="Skripsi" data-prodi="Teknik Informatika" data-year="2026">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Skripsi</span>
+              <span class="font-label text-label-md text-on-surface-variant">Teknik Informatika · 2026</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-on-surface">
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="hover:text-primary">Optimasi Deteksi Retakan Jalan Berbasis Vision Transformer pada Citra Drone</a>
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">Nadia Kusumawardhani · Pembimbing: Dr. Arif Wibowo, M.Kom.</p>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Computer Vision</span>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Infrastruktur Jalan</span>
+            </div>
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:underline">
+              <span>Lihat Detail &amp; Abstrak</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="repo-item bg-surface border border-outline rounded-card p-6 flex flex-col gap-3" data-type="Tesis" data-prodi="Teknik Sipil" data-year="2026">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Tesis</span>
+              <span class="font-label text-label-md text-on-surface-variant">Teknik Sipil · 2026</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Khusus Sivitas FT</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-on-surface">
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="hover:text-primary">Analisis Kinerja Seismik Gedung Bertingkat dengan Peredam Viskoelastik</a>
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">Fajar Nugraha, S.T. · Pembimbing: Prof. Dr. Ratna Dewi, S.T., M.Sc.</p>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Rekayasa Gempa</span>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Struktur Beton</span>
+            </div>
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:underline">
+              <span>Lihat Detail &amp; Abstrak</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="repo-item bg-surface border border-outline rounded-card p-6 flex flex-col gap-3" data-type="Penelitian Dosen" data-prodi="Teknik Elektro" data-year="2025">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm">Penelitian Dosen</span>
+              <span class="font-label text-label-md text-on-surface-variant">Teknik Elektro · 2025</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-on-surface">
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="hover:text-primary">Manajemen Energi Microgrid Hibrida Surya-Baterai di Wilayah Pesisir Sulawesi Tenggara</a>
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">Ir. Bagas Santoso, Ph.D. · Ketua Tim Peneliti</p>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Microgrid</span>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Energi Terbarukan</span>
+            </div>
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:underline">
+              <span>Lihat Detail &amp; Abstrak</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="repo-item bg-surface border border-outline rounded-card p-6 flex flex-col gap-3" data-type="Skripsi" data-prodi="Teknik Mesin" data-year="2025">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">Skripsi</span>
+              <span class="font-label text-label-md text-on-surface-variant">Teknik Mesin · 2025</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Akses Terbuka</span>
+          </div>
+          <h2 class="font-headline text-title-lg text-on-surface">
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="hover:text-primary">Simulasi CFD Aliran Udara pada Turbin Angin Sumbu Vertikal Tipe Savonius</a>
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant">Rizky Ramadhan · Pembimbing: Dr. Ir. Hendra Kusuma, M.T.</p>
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-outline">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">CFD</span>
+              <span class="px-2 py-0.5 rounded-sm bg-surface-subtle text-on-surface-variant font-label text-label-sm">Aerodinamika</span>
+            </div>
+            <a href="../detail-karya-ilmiah/DetailKaryaIlmiah.html" class="inline-flex items-center gap-1 font-label text-label-md text-primary hover:underline">
+              <span>Lihat Detail &amp; Abstrak</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </article>
+      </section>
+
+      <div id="repo-empty" hidden class="bg-surface border border-outline rounded-card p-10 text-center flex flex-col items-center gap-3">
+        <i data-lucide="search-x" class="w-8 h-8 text-on-surface-variant"></i>
+        <h3 class="font-headline text-title-lg text-on-surface">Karya ilmiah tidak ditemukan</h3>
+        <button id="repo-reset" type="button" class="px-4 py-2 rounded-button bg-primary text-on-primary font-label text-label-lg cursor-pointer">Reset Filter</button>
+      </div>
+    </main>
+
+    <!-- Public Footer -->
+    <footer class="bg-surface border-t border-outline mt-8">
+      <div class="max-w-[1280px] mx-auto px-6 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="flex items-center gap-3">
+          <div class="w-8 h-8 rounded-button bg-primary text-on-primary flex items-center justify-center">
+            <i data-lucide="library" class="w-4 h-4"></i>
+          </div>
+          <div>
+            <p class="font-headline text-title-md text-primary">KALIBRASI FT</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Perpustakaan Fakultas Teknik Universitas Halu Oleo</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-6 text-body-sm text-on-surface-variant">
+          <a href="../katalog-buku/KatalogBuku.html" class="hover:text-primary">Katalog Buku</a>
+          <a href="../koleksi-digital/KoleksiDigital.html" class="hover:text-primary">Koleksi Digital</a>
+          <a href="RepositoriKaryaIlmiah.html" class="hover:text-primary">Repositori</a>
+          <a href="../login/Login.html" class="hover:text-primary">Masuk Portal</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) lucide.createIcons();
+      const search = document.getElementById('repo-search');
+      const type = document.getElementById('repo-type');
+      const prodi = document.getElementById('repo-prodi');
+      const year = document.getElementById('repo-year');
+      const items = Array.from(document.querySelectorAll('.repo-item'));
+      const list = document.getElementById('repo-list');
+      const empty = document.getElementById('repo-empty');
+      const count = document.getElementById('repo-count');
+
+      function filter() {
+        const q = search.value.trim().toLowerCase();
+        let vis = 0;
+        items.forEach(el => {
+          const ok = (!q || el.textContent.toLowerCase().includes(q)) &&
+            (!type.value || el.dataset.type === type.value) &&
+            (!prodi.value || el.dataset.prodi === prodi.value) &&
+            (!year.value || el.dataset.year === year.value);
+          el.hidden = !ok;
+          if (ok) vis++;
+        });
+        list.hidden = vis === 0;
+        empty.hidden = vis > 0;
+        count.textContent = 'Menampilkan ' + vis + ' dari 3.910 karya ilmiah';
+      }
+      [search, type, prodi, year].forEach(el => { el.addEventListener('input', filter); el.addEventListener('change', filter); });
+      document.getElementById('repo-reset').addEventListener('click', () => {
+        search.value = ''; type.value = ''; prodi.value = ''; year.value = ''; filter();
+      });
+    });
+  </script>
+
+
+</body></html>
